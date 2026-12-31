@@ -15,6 +15,8 @@ async function load() {
   addContents(heading);
   addCover(base, heading);
   addCopyButtons();
+  // Section links only exist now, so the browser couldn't follow one on its own
+  if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
 }
 
 function addContents(title) {

@@ -7,7 +7,8 @@ let reports = [];
 fetch('posts/posts.json').then(r => r.json()).then(data => { reports = data; }).catch(() => {});
 
 function print(text) {
-  output.append(`\n${text}`);
+  // No blank lines at the top of a cleared console
+  output.append(output.textContent ? `\n${text}` : text.trimStart());
   output.scrollTop = output.scrollHeight;
 }
 

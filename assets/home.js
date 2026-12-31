@@ -85,6 +85,8 @@ fetch('posts/posts.json')
     search.addEventListener('input', render);
     sort.addEventListener('change', render);
     render();
+    // The cards make the page taller, so a jump from another page has to be repeated
+    if (location.hash === '#research') document.getElementById('research').scrollIntoView();
   })
   .catch(() => { list.textContent = 'Could not load reports. Check posts/posts.json.'; });
 
