@@ -1,0 +1,25 @@
+[
+  {
+    "slug": "raspberry-robin",
+    "title": "Deep Dive into the Raspberry Robin Worm and Emulation",
+    "date": "2024-08",
+    "tags": ["Windows", "Worm"],
+    "summary": "How Raspberry Robin gets in, what it does next and where defenders can catch it."
+  },
+  {
+    "slug": "dragonforce-blog",
+    "title": "Inside DragonForce: How a Ransomware Cartel's Payload Actually Runs",
+    "date": "2026-10-01",
+    "tags": ["Windows", "Ransomware", "Blog"],
+    "summary": "Seqrite blog following the payload from reconnaissance to post-encryption activity.",
+    "url": "https://www.seqrite.com/blog/inside-dragonforce-how-a-ransomware-cartels-payload-actually-runs",
+    "cover": "posts/dragonforce/cover-blog.svg"
+  },
+  {
+    "slug": "wannacry",
+    "title": "WannaCry Ransomware Analysis",
+    "date": "2024-06",
+    "tags": ["Windows", "Ransomware"],
+    "summary": "The kill switch, the service it installs and how the second stage is unpacked."
+  }
+]

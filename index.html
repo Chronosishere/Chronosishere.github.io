@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#070a12">
+  <title>Chronosishere | Kernel Debugging, Malware Analysis, Reverse Engineering</title>
+  <meta name="description" content="Kernel debugging, malware analysis and reverse engineering research by Ayush Singh Sachan.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <a class="brand" href="./">Chrono<span>sishere</span></a>
+      <nav aria-label="Main">
+        <a href="#focus">Focus</a>
+        <a href="#debugger">Debugger</a>
+        <a href="#research">Research</a>
+        <a href="about.html">About</a>
+        <a href="https://github.com/Chronosishere">GitHub</a>
+        <button id="motion" type="button">Motion</button>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <canvas id="network" aria-hidden="true"></canvas>
+    <div class="wrap hero-grid">
+      <div>
+        <p class="typed">&gt; <span id="typed">malware analysis</span></p>
+        <h1>One instruction<br><span>at a time.</span></h1>
+        <p class="lead">Ayush Singh Sachan, Security Researcher working on kernel debugging, malware analysis and reverse engineering.</p>
+        <a class="button" href="#debugger">Step through it →</a>
+        <a class="button ghost" href="#research">Read research</a>
+        <div class="stats">
+          <div><strong id="stat-reports">0</strong><small>Reports</small></div>
+          <div><strong id="stat-topics">0</strong><small>Topics</small></div>
+        </div>
+      </div>
+      <div class="console-slot">
+        <div id="terminal" class="terminal">
+          <div class="terminal-bar"><i></i><i></i><i></i><span>kernel session · chronos</span></div>
+          <div id="output" class="terminal-output" aria-live="polite">Type "help", or pick a command below.</div>
+          <div class="shortcuts">
+            <button type="button" data-command="help">help</button>
+            <button type="button" data-command="ls">ls</button>
+            <button type="button" data-command="t">t</button>
+            <button type="button" data-command="g">g</button>
+            <button type="button" data-command="r">r</button>
+            <button type="button" data-command="clear">clear</button>
+          </div>
+          <form id="prompt">
+            <label for="command">0: kd&gt;</label>
+            <input id="command" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="go" aria-label="Terminal command">
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="focus" class="wrap focus">
+    <h2 class="section-title"><small>What I work on</small>Focus areas</h2>
+    <div class="pillars">
+      <div class="pillar">
+        <code>ring 0</code>
+        <h3>Kernel Debugging</h3>
+        <p>Inspecting Windows from the inside: drivers, breakpoints, memory and kernel structures.</p>
+        <small>WinDbg · Kernel drivers · OS internals</small>
+      </div>
+      <div class="pillar">
+        <code>behaviour</code>
+        <h3>Malware Analysis</h3>
+        <p>Studying what a sample does, how it persists and what defenders can detect.</p>
+        <small>Static · Dynamic · MITRE ATT&amp;CK</small>
+      </div>
+      <div class="pillar">
+        <code>internals</code>
+        <h3>Reverse Engineering</h3>
+        <p>Reading compiled code to recover logic, structure and intent.</p>
+        <small>x86-64 Assembly · x64dbg · Patch diffing</small>
+      </div>
+    </div>
+  </section>
+
+  <section id="debugger" class="wrap">
+    <h2 class="section-title"><small>Try it</small>Step through, one instruction at a time</h2>
+    <p class="section-lead">A simulated debugger running a harmless decoding loop. Step through it, or select a line to set a breakpoint and press Go.</p>
+    <div class="terminal debugger">
+      <div class="terminal-bar"><i></i><i></i><i></i><span>decoder.exe · simulation</span></div>
+      <div class="toolbar">
+        <button type="button" id="dbg-step">Step</button>
+        <button type="button" id="dbg-go">Go</button>
+        <button type="button" id="dbg-restart">Restart</button>
+      </div>
+      <div class="panes">
+        <div class="pane"><h3>Disassembly</h3><div id="disassembly"></div></div>
+        <div class="pane"><h3>Registers</h3><pre id="registers"></pre></div>
+        <div class="pane wide"><h3>Memory</h3><div id="memory"></div></div>
+      </div>
+      <p id="note" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <main id="research" class="wrap">
+    <h2 class="section-title"><small>Research library</small>Latest investigations</h2>
+    <div class="controls">
+      <input id="search" type="search" placeholder="Search reports" aria-label="Search reports">
+      <select id="sort" aria-label="Sort reports">
+        <option value="newest">Newest first</option>
+        <option value="title">Title A–Z</option>
+      </select>
+    </div>
+    <div id="tags" class="chips"></div>
+    <div id="reports" class="grid" aria-live="polite"></div>
+  </main>
+
+  <footer>
+    <p><a href="about.html">About me</a> · <a href="https://www.linkedin.com/in/chronosishere/">LinkedIn</a> · <a href="https://github.com/Chronosishere">GitHub</a> · <a href="#">Back to top</a></p>
+    Chronosishere — security research by Ayush Singh Sachan. Views are my own.
+  </footer>
+
+  <button id="dock" type="button" aria-controls="terminal" aria-expanded="false">&gt;_ Console</button>
+
+  <script src="assets/home.js"></script>
+  <script src="assets/effects.js"></script>
+  <script src="assets/debugger.js"></script>
+  <script src="assets/terminal.js"></script>
+</body>
+</html>

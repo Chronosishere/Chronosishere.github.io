@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-450 -450 900 900">
+  <defs><linearGradient id="ring" gradientUnits="userSpaceOnUse" x1="-430" y1="-430" x2="430" y2="430"><stop stop-color="#5eead4"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs>
+  <g fill="none" stroke="url(#ring)">
+    <circle r="430" stroke-opacity=".4" stroke-width="2"/>
+    <circle r="405" stroke-opacity=".65" stroke-width="18" stroke-dasharray="3 39.4"/>
+    <circle r="360" stroke-opacity=".45" stroke-width="3" stroke-dasharray="500 90 120 60"/>
+    <circle r="300" stroke-opacity=".3" stroke-width="30" stroke-dasharray="2 14"/>
+    <path d="M0 -430V-330M430 0H330M0 430V330M-430 0H-330" stroke-width="4" stroke-opacity=".8"/>
+  </g>
+</svg>
